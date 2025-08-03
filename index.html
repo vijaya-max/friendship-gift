@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Friendship Day, Ma 💕</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(to bottom right, #ffe4ec, #ffe6fa);
+      margin: 0;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #e75480;
+      font-size: 2.5rem;
+    }
+    .button {
+      background-color: #f9a8d4;
+      color: white;
+      padding: 1em 2em;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 30px;
+    }
+    .guddu-emoji {
+      width: 70px;
+      height: 70px;
+      background: radial-gradient(circle at 35% 35%, #ffcad4, #f9a8d4);
+      border-radius: 50%;
+      position: fixed;
+      bottom: 80px;
+      right: 10px;
+      animation: bounce 2s infinite;
+      box-shadow: 0 0 0 3px #f472b6;
+    }
+    .guddu-emoji::before {
+      content: '👧';
+      font-size: 40px;
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      animation: blink 3s infinite;
+    }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+  </style>
+</head>
+<body>
+  <h1>Happy Friendship Day, Ma 💕</h1>
+  <button class="button" onclick="window.location.href='page2.html'">Start the Journey 💌</button>
+  <div class="guddu-emoji"></div>
+  <audio autoplay loop controls>
+    <source src="https://dl.dropboxusercontent.com/scl/fi/uob9eeplkki5w1wwiiqif/3-Nenu-Nuvvantu-SenSongsMp3.Co.mp3?rlkey=f25z1ogjf0me7fehe59k129hs&st=2yqd4f7j&dl=1" type="audio/mpeg">
+  </audio>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>You Care for Me</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: #fff0f5;
+      padding: 40px;
+      text-align: center;
+      color: #5e2c5e;
+    }
+    .button {
+      margin-top: 30px;
+      padding: 1em 2em;
+      background-color: #f472b6;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .guddu-emoji {
+      width: 70px;
+      height: 70px;
+      background: radial-gradient(circle at 35% 35%, #ffcad4, #f9a8d4);
+      border-radius: 50%;
+      position: fixed;
+      bottom: 80px;
+      right: 10px;
+      animation: bounce 2s infinite;
+      box-shadow: 0 0 0 3px #f472b6;
+    }
+    .guddu-emoji::before {
+      content: '👧';
+      font-size: 40px;
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      animation: blink 3s infinite;
+    }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+  </style>
+</head>
+<body>
+  <h1>When You Care for Me Like a Baby 🍼</h1>
+  <p>I love the way you care for me like I’m your little baby. 🥹<br>You make me feel safe, understood, and deeply loved.<br>I want this friendship for life.</p>
+  <button class="button" onclick="window.location.href='page3.html'">Next 💖</button>
+  <div class="guddu-emoji"></div>
+  <audio autoplay loop controls>
+    <source src="https://dl.dropboxusercontent.com/scl/fi/uob9eeplkki5w1wwiiqif/3-Nenu-Nuvvantu-SenSongsMp3.Co.mp3?rlkey=f25z1ogjf0me7fehe59k129hs&st=2yqd4f7j&dl=1" type="audio/mpeg">
+  </audio>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Story</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: #ffeef8;
+      padding: 40px;
+      text-align: center;
+      color: #7b2c74;
+    }
+    .button {
+      margin-top: 30px;
+      padding: 1em 2em;
+      background-color: #d63384;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .guddu-emoji {
+      width: 70px;
+      height: 70px;
+      background: radial-gradient(circle at 35% 35%, #ffcad4, #f9a8d4);
+      border-radius: 50%;
+      position: fixed;
+      bottom: 80px;
+      right: 10px;
+      animation: bounce 2s infinite;
+      box-shadow: 0 0 0 3px #f472b6;
+    }
+    .guddu-emoji::before {
+      content: '👧';
+      font-size: 40px;
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      animation: blink 3s infinite;
+    }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+  </style>
+</head>
+<body>
+  <h1>From Inter to Degree ✨</h1>
+  <p>We spent amazing times in inter… telling stories, laughing, and you taking care of me like a baby.<br>Then, without knowing, we joined the same college too!<br>Now we’re even closer 💞</p>
+  <button class="button" onclick="window.location.href='page4.html'">Next 💘</button>
+  <div class="guddu-emoji"></div>
+  <audio autoplay loop controls>
+    <source src="https://dl.dropboxusercontent.com/scl/fi/uob9eeplkki5w1wwiiqif/3-Nenu-Nuvvantu-SenSongsMp3.Co.mp3?rlkey=f25z1ogjf0me7fehe59k129hs&st=2yqd4f7j&dl=1" type="audio/mpeg">
+  </audio>
+</body>
+</html>
